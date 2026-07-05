@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Rohan27s/posthell",
+  "title": "Posthell",
+  "description": "Social media scheduler for AI agents: draft posts into a human-approved queue for 15 networks.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.posthell.com/mcp",
+  "icons": [
+    {
+      "src": "https://www.posthell.com/web-app-manifest-512x512.png",
+      "sizes": ["512x512"],
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.posthell.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token using a posthell API key, e.g. 'Bearer ph_...'. Create one in the posthell dashboard's Agents tab (https://www.posthell.com/dashboard).",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
